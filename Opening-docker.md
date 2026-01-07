@@ -5,7 +5,7 @@ Docker is similar to a virtual machine, but for specific software. For example, 
 ## Objectives
 * Install and run a docker image of the course base image (bcb420-base-image:winter2026).
 
-## Entry
+# Entry
 
 To use docker you need to install it first (https://www.docker.com/products/docker-desktop). For the laptop I am currently using (Windows, Intel chip), I used the AMD64 installer. 
 
