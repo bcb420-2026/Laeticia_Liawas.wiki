@@ -1,3 +1,5 @@
+# Introduction
+
 Welcome to the Laeticia_Liawas wiki!
 
 This wiki is a place for me to put all my journal entries throughout the BCB420 course!
@@ -5,4 +7,9 @@ This wiki is a place for me to put all my journal entries throughout the BCB420 
 This page in particular is a place to gather links to all the journal entries.
 
 Will be edited as the semester progresses
+
+# Entry list
+
+* [Opening docker](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/Opening-docker)
+
 
