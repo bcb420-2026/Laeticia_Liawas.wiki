@@ -1,1 +1,6 @@
 Welcome to the Laeticia_Liawas wiki!
+
+This wiki is a place for me to put all my journal entries throughout the BCB420 course!
+This page in particular is a place to gather links to all the journal entries.
+Will be edited as the semester progresses
+
