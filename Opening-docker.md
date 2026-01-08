@@ -24,6 +24,6 @@ PASSWORD is to set the rstudio password (username is rstudio), doesn't matter if
 
 3. Go to `localhost:8787` (or whatever port # is specified in the -p option), and login to RStudio with the username `rstudio` and the password denoted in `PASSWORD=`.
 
-4. When done, save everything, close the window and terminate the program by Ctrl + C. If you do this, all processes will be forcibly terminated so be sure to save everything.
+4. When done, save everything, close the window and terminate the program by Ctrl + C. If you do this, all processes will be forcibly terminated so be sure to save everything. Files on the desktop will show up in the /projects directory on the docker RStudio.
 
 5. When relevant, push changes to github.
