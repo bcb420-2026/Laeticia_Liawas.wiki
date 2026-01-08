@@ -1,8 +1,7 @@
 # Overview
-## Abstract
 Docker is similar to a virtual machine, but for specific software. For example, you can use images of a software (e.g. RStudio) and use it through Docker containers. One of the uses for it is that you don't need to face difficulties when the tools you want to use are only available for certain versions of programmes or languages. For example, if you have been using R 4.4 but the tool you want only works with 4.5, then you can complete one part of your work in an image of a container with one version, and continue it in an image for a container for the other version. This entry is about opening a Docker image.
 
-## Objectives
+# Objectives
 * Install and run a docker image of the course base image (bcb420-base-image:winter2026).
 
 # Entry
