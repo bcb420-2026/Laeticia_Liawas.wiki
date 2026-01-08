@@ -11,5 +11,6 @@ Will be edited as the semester progresses
 # Entry list
 
 * [Opening docker](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/Opening-docker)
+* [Creating a docker image](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/Creating-a-docker-image)
 
 
