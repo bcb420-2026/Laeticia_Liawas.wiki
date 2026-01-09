@@ -16,7 +16,7 @@ You can use the GUI to run the image, but you can also use the terminal. I think
 
 ### Steps:
 
-1. Open the terminal and cd into the directory you want. In this course I have cloned the course repo, and I should cd into the local copy of the repo going forward (bcb420). Then launch WSL.
+1. Open the terminal and cd into the directory you want **DO NOT forget this or else stuff wont save at the place you expect them to**. In this course I have cloned the course repo, and I should cd into the local copy of the repo going forward (bcb420). Then launch WSL. (Not sure if you can do it in Powershell, but I can't get it to work? So might as well launch WSL)
 
 2. Run the command: `docker run -e PASSWORD=changeit -v "$(pwd)":/home/rstudio/projects -p 8787:8787 risserlin/bcb420-base-image:winter2026`
 PASSWORD is to set the rstudio password (username is rstudio), doesn't matter if multiple users are not using this.
