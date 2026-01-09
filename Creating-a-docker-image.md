@@ -43,3 +43,9 @@ For the notebook, I need to do the following:
 * Compute the fold change for each gene
 
 I assume that there is no specific way I need to do this? I sampled 50 numbers from 1 to 30 with replacement (`sample()`), then created a matrix from these numbers, then made a dataframe where each column i in the df = matrix[,i]/matrix[,i+5]. This is because each column in the matrix pairs up with the corresponding control column, which is 5 columns away from it. The notebook (and the dockerfile) has been pushed into the repo. 
+
+# References
+
+Isserlin, R. (2026). Lecture 1 - Docker. BCB420H1 S LEC0101 (Quercus). https://q.utoronto.ca/courses/415975/files/41111362?module_item_id=7359320.
+
+Srivastav, R. (2025). Our First Image. A Docker Tutorial for Beginners. https://docker-curriculum.com/#our-first-image.
