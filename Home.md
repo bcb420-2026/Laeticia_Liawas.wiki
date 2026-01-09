@@ -14,6 +14,6 @@ This page in particular is a place to gather links to all the journal entries.
 
 # Entry list
 
-* [Opening docker](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/Opening-docker)
-* [Creating a docker image](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/Creating-a-docker-image)
+* [Account Setup - Opening docker](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/Opening-docker)
+* [HW1 - Creating a docker image](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/Creating-a-docker-image)
 
