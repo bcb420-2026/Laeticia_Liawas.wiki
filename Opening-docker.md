@@ -28,3 +28,7 @@ PASSWORD is to set the rstudio password (username is rstudio), doesn't matter if
 4. When done, save everything, close the window and terminate the program by Ctrl + C. If you do this, all processes will be forcibly terminated so be sure to save everything. Files on the desktop will show up in the /projects directory on the docker RStudio.
 
 5. When relevant, push changes to github.
+
+# References
+
+Isserlin, R. (2026). Lecture 1 - Docker. BCB420H1 S LEC0101 (Quercus). https://q.utoronto.ca/courses/415975/files/41111362?module_item_id=7359320.
