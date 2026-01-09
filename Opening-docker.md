@@ -4,8 +4,10 @@ Docker is similar to a virtual machine, but for specific software. For example, 
 # Objectives
 * Install and run a docker image of the course base image (bcb420-base-image:winter2026).
 
-# Entry
+# Duration
+Estimated 30 mins; actual 1 hour?
 
+# Entry
 To use docker you need to install it first (https://www.docker.com/products/docker-desktop). For the laptop I am currently using (Windows, Intel chip), I used the AMD64 installer. 
 
 Then, to use a docker container, I first needed the container for the course. In the GUI, I searched for the bcb420-base-image and pulled the one with the winter2026 tag. This container has RStudio with some useful CRAN/Bioc packages installed.
