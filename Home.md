@@ -6,11 +6,14 @@ This wiki is a place for me to put all my journal entries throughout the BCB420 
 
 This page in particular is a place to gather links to all the journal entries.
 
-Will be edited as the semester progresses
+# About me
+
+* **Name:** Laeticia Liawas
+* **Program:** Bioinformatics and Computational Biology Specialist, Molecular Genetics and Microbiology Major + CS minor, 4th year
+* **Email:** laeticia.liawas@mail.utoronto.ca
 
 # Entry list
 
 * [Opening docker](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/Opening-docker)
 * [Creating a docker image](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/Creating-a-docker-image)
-
 
