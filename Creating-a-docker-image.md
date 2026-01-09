@@ -6,6 +6,10 @@ This journal entry details notes for creating a Dockerfile.
 
 Create a docker file as detailed in the homework assignment 1.
 
+
+# Duration
+Estimated 30 mins; actual 1 hour-ish?
+
 # Entry
 
 I based this off of this [docker tutorial](https://docker-curriculum.com/#our-first-image), and the [bcb420 base image](https//hub.docker.com/repository/docker/risserlin/bcb420-base-image).
