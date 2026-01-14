@@ -33,4 +33,4 @@ Can't reuse previous material, or adjust results. Can cite your own work if you 
 
 # References
 
-Steipe, B., & Isserlin, R. (2019). Chapter 5: Plagiarism and academic integrity. Unit 1 - Bioinfo prep. (https://bcb420-2025.github.io/General_course_prep/plagiarism.html#overview-3)
+Steipe, B., & Isserlin, R. (2019). Chapter 5: Plagiarism and academic integrity. Unit 1 - Bioinfo prep. https://bcb420-2025.github.io/General_course_prep/plagiarism.html#overview-3
