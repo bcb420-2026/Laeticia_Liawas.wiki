@@ -23,6 +23,7 @@ First we must specify the base image. Since we are building off of the bcb420 ba
 Then, I write the following RUN commands to run the following R commands to install the packages DESeq2, pheatmap and enrichplot.
 
 `RUN R -e 'BiocManager::install(c("DESeq2", "enrichplot")'`
+
 `RUN install2.r -d TRUE -r "https://cran.rstudio.com" pheatmap`
 
 These lines were modified from the Dockerfile in lecture 1. Note: be careful of quotation marks. In particular, make sure package names in RUN commands have "" around them.
