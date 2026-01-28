@@ -9,3 +9,5 @@ git subtree add --prefix=(directory you want to put all the new stuff in) (remot
 Note: the title got messed up, and I'm not sure what happened. Should be **Finding Expression Data with GEOmetadb**.
 
 Databases should not be pushed to repo. To make git ignore them, add them to the .gitignore (e.g. add `database.sqlite` or `*.sqlite`. The latter ignores any file of that filetype).
+
+To override special characters in R, enclose in backticks. -> ` 
