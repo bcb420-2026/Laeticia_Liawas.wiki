@@ -28,7 +28,9 @@ Then, I write the following RUN commands to run the following R commands to inst
 
 These lines were modified from the Dockerfile in lecture 1. Note: be careful of quotation marks. In particular, make sure package names in RUN commands have "" around them.
 
-After that, save this file as 'Dockerfile'. Then, cd into the directory with this file, run WSL, then run `docker build -t [NAME OF IMAGE] .`. With this command, docker will look for the Dockerfile in the directory given (which is the current working directory, denoted by .), and build it. If it asks to login, run docker login (make sure you are logged in at Docker desktop) (I think?). -t [NAME] lets us name the image, otherwise it will not have any name.
+After that, save this file as 'Dockerfile'. Then, cd into the directory with this file, run WSL, then run `docker build -t [NAME OF IMAGE] .`. NOTE: DO NOT FORGET THAT DOT AT THE END, IT DENOTES THE FILE WHERE THE DOCKERFILE IS LOCATED
+
+With this command, docker will look for the Dockerfile in the directory given (which is the current working directory, denoted by .), and build it. If it asks to login, run docker login (make sure you are logged in at Docker desktop) (I think?). -t [NAME] lets us name the image, otherwise it will not have any name.
 
 After successful building, the image should be available at the Images tab in the Docker desktop app. To test it out, we can run it the same way, but replacing the base image with the one we made:
 
