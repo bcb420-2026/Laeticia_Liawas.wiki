@@ -2,6 +2,7 @@ Link to notebook (generated using `bookdown` R package): https://bcb420-2026.git
 
 To pull from a repo as a subtree: 
 
-git subtree add --prefix (local-directory-name) (remote-repo-URL) (branch-name) --squash
+git remote add (remote name) (remote url)
+git subtree add --prefix=(directory you want to put all the new stuff in) (remote-name) (branch-name) --squash
 
 Note: the title got messed up, and I'm not sure what happened. Should be **Finding Expression Data with GEOmetadb**.
