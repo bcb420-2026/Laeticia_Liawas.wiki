@@ -14,7 +14,7 @@ This page in particular is a place to gather links to all the journal entries.
 
 # Entry list
 
-The hyperlinks in this entry list will lead to a markdown notebook, if available. Miscellaneous notes (e.g. on reminders and such about code and analysis etc) written while working on the notebooks can be found in the corresponding wiki page, see the GitHub wiki page contents.
+The hyperlinks in this entry list will lead to a markdown notebook, if available. Miscellaneous notes (e.g. on reminders and such about code and analysis etc) written while working on the notebooks can be found in the corresponding wiki page, see the GitHub wiki pages.
 
 * [Journal Entry on Plagiarism](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/Journal-Entry-on-Plagiarism)
 * [Account Setup - Opening docker](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/Account-Setup-%E2%80%90-Opening-docker)
