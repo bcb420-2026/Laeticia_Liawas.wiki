@@ -9,7 +9,7 @@ A journal entry detailing the plagiarism guidelines and the Full Disclosure Poli
 
 # Duration
 
-Estimated 30 mins, actual 
+Estimated 30 mins, actual 30 min
 
 # Entry
 
