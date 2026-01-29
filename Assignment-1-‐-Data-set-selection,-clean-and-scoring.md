@@ -23,3 +23,4 @@ To cite the GEO database:
 
 To convert DOIs to bibtex (because I need a `references.bib` file), I can use this page: [doi2bib](https://www.doi2bib.org/)
 
+[This website](https://www.ncbi.nlm.nih.gov/geo/info/qqtutorial.html) shows keywords for dataset queries in GEO.
