@@ -15,4 +15,9 @@ From the [assignment Quercus page](https://q.utoronto.ca/courses/415975/assignme
 
 I like the idea of using GEOmetadb for the initial search because I can use SQL queries, however I would prefer not to download the .sqlite file locally, and the downloaded database is also often not very up to date as I'd like. So, I would prefer to look for it through the [GEO website](https://www.ncbi.nlm.nih.gov/geo/).
 
+To cite the GEO database:
+* Original paper: https://doi.org/10.1093/nar/30.1.207
+* Latest paper: https://doi.org/10.1093/nar/gks1193
+
+To convert DOIs to bibtex (because I need a `references.bib` file), I can use this page: [doi2bib](https://www.doi2bib.org/)
 
