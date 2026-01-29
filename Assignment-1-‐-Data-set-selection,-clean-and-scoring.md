@@ -27,13 +27,21 @@ To convert DOIs to bibtex (because I need a `references.bib` file), I can use th
 
 # 1/29/2026
 
-In GEO, I used this search query:
+I considered finding datasets relating to diabetes, tuberculosis, eczema and tropical mosquito-borne diseases like dengue. They were conditions which people I know are experiencing or had experienced, so I thought it would be interesting to learn more about them for this assignment.
 
-`("Homo sapiens"[Organism] AND ("diabetes mellitus"[MeSH Terms] OR "diabetes insipidus"[MeSH Terms]`
+In GEO, I used this pattern for search query:
 
-`OR diabetes[All Fields]) AND 2020/01[PDAT] : 2026/01[PDAT]`
+`("Homo sapiens"[Organism] AND (<condition>) AND 2020/01[PDAT] : 2026/01[PDAT]`
 
 `AND "expression profiling by high-throughput sequencing"[GTYP]) AND "Homo sapiens"[porgn] NOT scRNA-seq[All Fields]`
 
 I chose to look for experiments relating to diabetes, because I thought it would be interesting. Many people I know also have experienced this disease, so I wanted to learn more about it through this assignment.
+
+In using 'dengue' as the search term, I came across this GSE: [Unraveling potential gene biomarkers for dengue infection through RNA sequencing](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE279208). In this pilot study, the authors wanted to look for biomarkers for identifying dengue progression, by collecting blood samples from healthy patients, patients with dengue fever and potential to progress to a more severe state ('warning signs') and patients with severe dengue infection. They then quantified the total mRNA from the blood samples.
+
+The DOI for the original paper is: https://doi.org/10.1007/s11262-024-02114-2
+
+Next, I need to be able to firstly, download the dataset in a 'hands-off' way i.e. not manually, then compute overview statistics for data quality, map to HUGO symbols, and then handle outliers if needed.
+
+
 
