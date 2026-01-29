@@ -13,3 +13,6 @@ From the [assignment Quercus page](https://q.utoronto.ca/courses/415975/assignme
 * Contains at least 2 classes, or conditions to enable differential expression calculation
 * mapped to unique human gene identifiers. 
 
+I like the idea of using GEOmetadb for the initial search because I can use SQL queries, however I would prefer not to download the .sqlite file locally, and the downloaded database is also often not very up to date as I'd like. So, I would prefer to look for it through the [GEO website](https://www.ncbi.nlm.nih.gov/gds/).
+
+
