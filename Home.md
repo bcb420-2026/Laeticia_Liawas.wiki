@@ -21,4 +21,5 @@ The hyperlinks in this entry list will lead to a markdown notebook, if available
 * [HW1 - Creating a docker image](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/HW1-%E2%80%90-Creating-a-docker-image)
 * [HW2 - using GEOmetadb (R)](https://bcb420-2026.github.io/Laeticia_Liawas/in_class_exercises/using_geometadb/docs/)
 * [About me - RMarkdown practice](https://bcb420-2026.github.io/Laeticia_Liawas/in_class_exercises/rmarkdown_tut/)
+* [HW3 - Identity mapping](https://bcb420-2026.github.io/Laeticia_Liawas/in_class_exercises/identity_mapping/docs/)
 
