@@ -43,5 +43,8 @@ The DOI for the original paper is: https://doi.org/10.1007/s11262-024-02114-2
 
 Next, I need to be able to firstly, download the dataset in a 'hands-off' way i.e. not manually, then compute overview statistics for data quality, map to HUGO symbols, and then handle outliers if needed.
 
+# 1/2/2026
 
+Because the previous dataset was potentially difficult to work with, I decided to try choosing a different one. Using the same method previously, I chose another dataset which is [Innate Lymphoid Cells Activation and Transcriptomic Changes in Response to Human Dengue Infection](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155672). This study was done to explore the role of helper innate lymphoid cells in dengue virus infections. The authors quantified the RNA in hILCs from infected patients in the febrile phase (one day before fever subsides) and the convalescent phase (two months after discharge from the hospital). They collected blood samples from patients of dengue fever (DF) and dengue haemorrhagic fever (DHF) from these two periods, quantified and phenotyped hILCs using flow cytometry and conducted RNA-seq. The accession number for this series is `[GSE155672](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE155672)`.
 
+The DOI for the original paper is: https://doi.org/10.3389/fimmu.2021.599805.
