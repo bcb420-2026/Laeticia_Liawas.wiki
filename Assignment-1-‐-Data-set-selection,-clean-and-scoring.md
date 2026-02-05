@@ -58,11 +58,17 @@ Today I decided to read through the [original publication](https://doi.org/10.33
 To guide the analysis and the report, I have chosen the research question: "Is there a difference in gene expression of hILC cells in DENV patients with differing severity during the febrile phase?".
 
 1: original paper
+
 2: https://doi.org/10.1038/nature12060
+
 3: https://doi.org/10.1016/j.virusres.2022.199018
+
 4: https://doi.org/10.1038/nri3916
+
 5: https://doi.org/10.1038/nri3014
+
 6: 10.3389/fcimb.2020.574417
+
 7: https://doi.org/10.1016/j.it.2020.03.002
 
 Dengue virus (DENV) is a persistent threat, most prevalent in tropical and subtropical areas, to human health (1,2). Clinical manifestations of DENV infection range from asymptomatic to potentially fatal. On the one hand, cases could be asymptomatic or with mild dengue fever (DF). On the other hand, infection could lead to severe illness such as in cases of dengue haemorrhagic syndrome, in which there is unusually high vascular permeability, and dengue shock syndrome (DSS), where hypoglycemia occurs often as a result of the increased vascular permeability (2, 3). DENV infections typically have 2 or 3 phases. The first phase, known as the febrile phase, involves symptoms such as fever and vomiting and commonly lasts for a week. More severe infections may go into a critical phase, where symptoms such as increased vascular permeabilisation start to manifest. The recovery, or convalescent phase is the last phase, in which the patient starts to recover and symptoms start to subside (1,3).
