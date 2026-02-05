@@ -77,5 +77,5 @@ The various ways DENV infection manifests in different individuals arises from i
 
 One such cell type involved in the innate immune response is the helper innate lymphoid cell (hILC), which is itself a subtype of innate lymphoid cells (7). These cells have been found to play critical roles in the host immune response to various viruses, however many of these findings have only been demonstrated in mouse models and in human systems, there are limited studies on natural infection responses (1). This research gap has thus motivated Poonpanichakul et. al (2021) to investigate the role of hILCs in DENV infection response, and it has motivated me to leverage the provided RNA sequencing data from hILCs in patients in different infection phases and with different disease severities to conduct my own analysis. In this report, I will detail my findings in trying to investigate whether there is a difference in hILC gene expression during the febrile phase of DF and DHF.
 
-
+I should add the references above to a reference manager (usually i use Mendeley). 
 
