@@ -17,3 +17,5 @@ Note: the title got messed up, and I'm not sure what happened. Should be **Findi
 Databases should not be pushed to repo. To make git ignore them, add them to the .gitignore (e.g. add `database.sqlite` or `*.sqlite`. The latter ignores any file of that filetype).
 
 To override special characters in R, enclose in backticks. -> ` 
+
+# References
