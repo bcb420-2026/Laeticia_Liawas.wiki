@@ -19,3 +19,5 @@ Databases should not be pushed to repo. To make git ignore them, add them to the
 To override special characters in R, enclose in backticks. -> ` 
 
 # References
+
+Isserlin, R. (2026, Jan 19). Exercise_Finding_Expression_data. GitHub. https://github.com/bcb420-2026/Exercise_Finding_Expression_data
