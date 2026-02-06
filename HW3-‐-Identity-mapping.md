@@ -8,3 +8,4 @@ Link to notebook (generated using `bookdown` R package): https://bcb420-2026.git
 
 # References
 
+Isserlin, R. (2026, Jan 27). Exercise_identifier_mapping. GitHub. https://github.com/bcb420-2026/Exercise_identifier_mapping
