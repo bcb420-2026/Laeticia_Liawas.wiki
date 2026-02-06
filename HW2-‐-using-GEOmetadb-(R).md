@@ -1,3 +1,9 @@
+# Overview
+
+This is an exercise to learn about using GEOmetadb as a way to explore GEO in R, using a locally downloaded version of GEO, and by using SQL queries.
+
+# Entry
+
 Link to notebook (generated using `bookdown` R package): https://bcb420-2026.github.io/Laeticia_Liawas/in_class_exercises/using_geometadb/docs/
 
 To pull from a repo as a subtree: 
