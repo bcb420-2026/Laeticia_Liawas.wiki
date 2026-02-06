@@ -8,5 +8,9 @@ Exercise was rendered using the `bookdown` R package.
 
 Notebook can be found here: https://bcb420-2026.github.io/Laeticia_Liawas/in_class_exercises/normalization/docs/
 
+If a file doesn't seem to be tracked by git, make sure to check if it is being ignored based on the .gitignore, because when adding other repos as a subtree, sometimes they have their own .gitignore.
+
 # References
+
+
 
