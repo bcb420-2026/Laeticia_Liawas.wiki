@@ -8,6 +8,6 @@ Link to notebook (generated using `bookdown` R package): https://bcb420-2026.git
 
 # References
 
-Isserlin, R. (2026, Jan 27). Exercise_identifier_mapping. GitHub. https://github.com/bcb420-2026/Exercise_identifier_mapping
+Isserlin, R. (2026, Jan 27). Exercise_identifier_mapping (GitHub). https://github.com/bcb420-2026/Exercise_identifier_mapping
 
 Isserlin, R. (2026). Lecture 5 - Identifier Mapping. BCB420H1 S LEC0101 (Quercus). https://q.utoronto.ca/courses/415975/files/41771201?module_item_id=7554149.
