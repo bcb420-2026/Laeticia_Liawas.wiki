@@ -12,5 +12,7 @@ If a file doesn't seem to be tracked by git, make sure to check if it is being i
 
 # References
 
-Isserlin, R. (2026, Feb 3). Exercise_data_normalization. GitHub. https://github.com/bcb420-2026/Exercise_data_normalization
+Isserlin, R. (2026, Feb 3). Exercise_data_normalization (GitHub). https://github.com/bcb420-2026/Exercise_data_normalization
+
+Isserlin, R. (2026). Lecture 6 - Normalization. BCB420H1 S LEC0101 (Quercus). https://q.utoronto.ca/courses/415975/files/41771204?module_item_id=7568468.
 
