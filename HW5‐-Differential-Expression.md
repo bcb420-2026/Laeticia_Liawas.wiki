@@ -10,7 +10,11 @@ Notebook can be found here: https://bcb420-2026.github.io/Laeticia_Liawas/in_cla
 
 # References
 
-Isserlin, R. (2026, Feb 3). Exercise_differential_expression. GitHub. https://github.com/bcb420-2026/Exercise_differential_expression
+Isserlin, R. (2026, Feb 3). Exercise_differential_expression (GitHub). https://github.com/bcb420-2026/Exercise_differential_expression
+
+Isserlin, R. (2026). Lecture 6 - Differential Expression. BCB420H1 S LEC0101 (Quercus). https://q.utoronto.ca/courses/415975/files/41929669?module_item_id=7568912.
+
+
 
 
 
