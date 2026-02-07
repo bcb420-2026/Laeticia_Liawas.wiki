@@ -1,6 +1,6 @@
 # Overview
 
-An exercise to learn about differential expression analysis with R, using packages `edegR`, `DEseq2`, `limma`.
+An exercise to learn about differential expression analysis with R, using packages `edgeR`, `DEseq2`, `limma`.
 
 # Entry
 
