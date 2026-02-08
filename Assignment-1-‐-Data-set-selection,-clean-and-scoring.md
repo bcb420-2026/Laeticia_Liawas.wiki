@@ -79,3 +79,75 @@ One such cell type involved in the innate immune response is the helper innate l
 
 I should add the references above to a reference manager (usually i use Mendeley). 
 
+# 2/7/2026
+
+EOD NOTE: This entry is very long, I essentially worked on the assignment the whole day!!! 
+
+Today I wanted to try and finish the assignment. Firstly, I copied over the introduction I wrote during the previous day (see the previous entry), and then added the citations.
+
+Next, I will work on the next section, which is selecting a dataset. In this section I added the reason I sought out this dataset, and I also added the GEO query I used to find the dataset. Then I used GEOquery to download the dataset. For GEOquery, there is a function to download only the supp. files, and it only needs the accession no. It returns a dataframe of the files downloaded and info about them. Also, if there are locally stored files from that accession no, it will use those locally stored files instead.
+
+Because there are a lot of rows, I used paged_table from the rmarkdown package to only display a subset of the rows and columns. With this, the table will not look so large, but one could flip through if they wanted to see the rest of the table. I also filtered for febrile phase samples using select from dplyr. Select acts like the SELECT clause from SQL, and filter works like WHERE. Select also has helpers which let you select certain column names, and are kind of like shortcuts to using grep. Also, I created a dataframe for metadata for the dataset, based on the sample names and the example in the class exercise. Even though all the samples I am using have the same phase, I decided to include a column for it anyway. The sample names follow the format of "DISEASE#_PHASE", so I decided to use strsplit similar to in lecture, but also adding an extra step to remove the number. 
+
+(Little tidbit of knowledge I somehow didn't know, seems you can also use tab for autocompleting variable names in RStudio)
+
+I encountered a weird bug when using gsub where the cursor did not reflect the character being deleted when I pressed backspace, also that there was a phantom quotation mark that was throwing an error. I retyped the variable that was causing it, and it seemed to go back to normal. [:digits:] or [:digit:] did not work, but only [0-9] did.
+
+The dataset seems to already have gene names mapped to it, and many of the ensembl ids seem to have versions. Either way, I continued to the cleaning step. 
+
+
+Firstly, I need to produce overview statistics. From the previous class exercises, from my understanding this is in relation to doing QC steps. I will refer to the DE class exercise for this. I have heard that DESeq2 and edgeR perform relatively similarly. Since DEseq2 appears to have a simpler pipeline, I decided to try it first. I decided to follow the pipeline detailed in the class exercise, including the QC steps.
+
+Referring to   
+
+Other thank doi2bib, you can also use other sources like https://www.bibme.org/ to generate bibtex entries for sources, especially for sources like websites.
+
+For table captions, I decided to just use the headers in each chunk. It may get long, but in my opinion if there is sufficient whitespace between the header and the actual code, readibility is not impeded too much.
+
+Ultimately, I decided not to look for outliers (not counting lowly expressed genes), to stay true to the original article. Because they were the ones who conducted the experiment, I did not see any reason for me to designate any data points as actual technical outliers. I REALLY HOPE this is okay because I really dont see much point in designating outliers by myself, if I didn't do the experiment myself; i.e. how would I know if something went wrong if I didn't do the experiment myself, and have no knowledge of anything that did.
+
+The workflow in the Quercus assignment page asks for identity mapping to be done after cleaning and before normalisation. But, I think I would prefer to do it from the start. Although the dataset already has gene names, I figured it wouldn't hurt to re-map them. Setting up Biomart and mapping seems to take a while.
+
+Interestingly, I couldn't use `hgnc_symbol` as a column name directly. Presumably this is because of the join, similar to how SQL handles identical column names during joins. The way I got it to work was:
+
+dengue_df <- dengue_df %>%
+
+  dplyr::left_join(mapping, 
+
+                   by = join_by(ENSG == ensembl_gene_id)) %>%
+  
+  dplyr::relocate(colnames(.)[ncol(.)]) %>%
+  
+  dplyr::mutate(hgnc = colnames(.)[ncol(.)])
+
+
+Some mapped gene names did not match the names from the dataset. Since the mapping should presumably be from the latest version of the databases, I should probably use those.
+
+It turns out there are some duplicates, and some ensembl ids that do not map to any hgnc symbol. Upon investigating by looking at the duplicated names, a lot of them map to RNAs and not genes. But soem of them also are genes. I decided to move the mapping back to after filtering, because some of them might have low expression counts. I also realise that filtering low counts should probably be done after normalising by CPM. I would like to use filterbyExp from edgeR, so I think I will actually try using that first.
+
+I'm quite confused here, but since edgeR requires the gene mapping, I guess I'll move it back up, before filtering. Then, I'll inspect the gene name mapping again and see if they can be set as rownames.
+
+filterByExp ignores non-numeric columns, so it's fine to put the whole count matrix in DGEList.
+
+Using this following chunk, I realise that after filtering, most of the duplicates are now filtered out:
+```{r duplicate-missing-hgnc}
+cat(sprintf("No. of duplicates", length(dge$genes$hgnc_symbol[duplicated(dge$genes$hgnc_symbol)])))
+
+cat(sprintf("Duplicated symbols:", unique(dge$genes$hgnc_symbol[duplicated(dge$genes$hgnc_symbol)])))
+```
+
+The only duplicates are now from ensembl ids that do not map to any hgnc symbol. Based on the assignment instructions, it seems that the expectation is that we work with genes with HUGO symbols. As such, I decided to remove genes with ensembl ids that do not map to any hgnc symbol, then define the DGEList, then filter lowly expressed genes, then name the count matrix in the DGEList as HUGO gene symbols.
+
+ALSO, I have decided again to use kable, because it would likely make adding captions easier.
+
+I decided against outputting the samples table after TMM normalisation, because from a layman's perspective I think it wouldn't be very easy to interpret.
+
+It wasn't in the assignment instructions, but I added a section header for exploratory analyses. I plan to do the same ones as in the class exercise.
+
+I realise that I need figures to "describe the data". Not exactly sure, but I am thinking of making boxplots for before and after normalisation and cleaning. I also realise that I should do some initial normalisation before filtering, then redo the normalisation.
+
+I also decided to remove summary stats for library size, because I didn't think they were any more informative than the size itself.
+
+For the differential gene expression analysis, I will go with the pipeline described in lecture.
+
+I'm still not sure what a BCV plot shows, so I have to look into that later. I'll call it a day today, and I need to continue with testing hypotheses later.
