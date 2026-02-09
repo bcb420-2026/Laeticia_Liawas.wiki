@@ -151,3 +151,22 @@ I also decided to remove summary stats for library size, because I didn't think 
 For the differential gene expression analysis, I will go with the pipeline described in lecture.
 
 I'm still not sure what a BCV plot shows, so I have to look into that later. I'll call it a day today, and I need to continue with testing hypotheses later.
+
+# 2/8/2026
+
+Biological coefficient of variance is a measure of how dispersed the gene expression values we have are. Higher values mean higher biological variance between replicates, where a value of >1 means there is very strong variability. Not a good sign because mine is kind of really high, but I personally would carry on with the analysis rather than simply remove stuff to make it look better. Since my data had fewer replicates to begin with. I am considering increasing the filtering threshold. I increased it from default values to min count 50, min total 75, but everything seems only slightly better. I think the best thing to do would be to just continue the analysis.
+
+EdgeR pipeline:
+
+* design matrix
+* set up comparisons (contrasts) (THIS IS FROM LIMMA)
+* estimate dispersal (estimatedisp)
+* use that to fit model
+* use model to find diff expressed genes
+
+For differential expression, I set the p-value cutoff to be 0.05. This is a commonly accepted cutoff, and after correction we can be even more confident in the results.
+
+I'm actually not sure how to find the final coverage of the dataset. Am I supposed to look for a fastqc file? Was this ever mentioned or did I miss it... :( I'm going to guess that it's how much of the original dataset our current 'working' dataset covers. final size/original size? Perhaps counts, because usually coverage refers to mapped reads right?
+
+
+
