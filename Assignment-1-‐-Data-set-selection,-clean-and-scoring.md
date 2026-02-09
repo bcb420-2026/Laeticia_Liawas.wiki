@@ -168,5 +168,7 @@ For differential expression, I set the p-value cutoff to be 0.05. This is a comm
 
 I'm actually not sure how to find the final coverage of the dataset. Am I supposed to look for a fastqc file? Was this ever mentioned or did I miss it... :( I'm going to guess that it's how much of the original dataset our current 'working' dataset covers. final size/original size? Perhaps counts, because usually coverage refers to mapped reads right?
 
+Ensembl keeps giving me errors where biomart can't connect. I've found that specifying a mirror helps.
+
 
 
