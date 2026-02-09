@@ -2,7 +2,7 @@
 
 In this assignment, I need to choose an expression data set and perform some processing and begin analysis with it. 
 
-Link to final notebook: https://bcb420-2026.github.io/Laeticia_Liawas/bcb420-assignment1/
+Link to final notebook: https://bcb420-2026.github.io/Laeticia_Liawas/bcb420-assignment1
 
 # 1/28/2026
 
