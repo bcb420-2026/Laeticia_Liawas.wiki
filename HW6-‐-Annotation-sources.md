@@ -31,7 +31,7 @@ There are various identifiers used for different types of members of pathways, i
 
 * Gene products: Ensembl identifiers, NCBI gene
 * Protein: UniProt identifiers
-* Metabolite: various, including wikidata, hmdb, chebi, kegg.compound, cas, 
+* Metabolite: various, including wikidata, hmdb, chebi, kegg.compound, cas
 
 # References
 
