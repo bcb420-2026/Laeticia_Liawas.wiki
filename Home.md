@@ -24,8 +24,10 @@ The hyperlinks in this entry list will lead to a markdown notebook, if available
 * [HW3 - Identity mapping](https://bcb420-2026.github.io/Laeticia_Liawas/in_class_exercises/identity_mapping/docs/)
 * [HW4 - Normalisation](https://bcb420-2026.github.io/Laeticia_Liawas/in_class_exercises/normalization/docs/)
 * [HW5 - Differential Expression](https://bcb420-2026.github.io/Laeticia_Liawas/in_class_exercises/differential_expression/docs/)
+* [HW6 - Annotation sources](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/HW6-%E2%80%90-Annotation-sources)
 
 ## Assignment entry list
 
 * [Assignment 1 - Data set selection, cleaning and scoring](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/Assignment-1-%E2%80%90-Data-set-selection,-clean-and-scoring) 
+
 
