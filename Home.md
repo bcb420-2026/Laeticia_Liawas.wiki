@@ -34,4 +34,4 @@ The hyperlinks in this entry list will lead to a markdown notebook, if available
 
 * [W1 Reading - 5 pillars of computational reproducibility](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/W1-Reading-%E2%80%90-5-pillars-of-computational-reproducibility)
 * [W1 Reading - Workflow managers](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/W1-Reading-%E2%80%90-Workflow-managers)
-
+* [W2 Reading - A practical guide to RNA sequencing analysis]
