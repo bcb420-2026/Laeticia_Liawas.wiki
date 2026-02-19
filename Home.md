@@ -32,3 +32,5 @@ The hyperlinks in this entry list will lead to a markdown notebook, if available
 
 ## Notes on readings
 
+* [W1 Reading - 5 pillars of computational reproducibility](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/W1-Reading-%E2%80%90-5-pillars-of-computational-reproducibility)
+
