@@ -6,6 +6,7 @@ Notes for the week 1 reading, "The five pillars of computational reproducibility
 
 <img width="464" height="361" alt="image" src="https://github.com/user-attachments/assets/195611e3-f909-4f65-8396-3dbf389cc50f" />
 
+
 Figure 1 adapted from Ziemann et al., 2023.
 
 ## Importance
