@@ -37,3 +37,4 @@ The hyperlinks in this entry list will lead to a markdown notebook, if available
 * [W2 Reading - A practical guide to RNA sequencing analysis](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/W2-Reading-%E2%80%90-A-practical-guide-to-RNA-sequencing-analysis)
 * [W2 Reading ‐ RNA sequencing: the teenage years](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/W2-Reading-%E2%80%90-RNA-sequencing:-the-teenage-years)
 * [W4 Reading - Selecting between-sample RNA-Seq normalization methods from the perspective of their assumptions](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/W4-Reading-%E2%80%90-Selecting-between%E2%80%90sample-RNA%E2%80%90Seq-normalization-methods-from-the-perspective-of-their-assumptions)
+* [W4 Reading - TMM](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/W4-Reading-%E2%80%90-TMM)
