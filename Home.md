@@ -41,3 +41,4 @@ The hyperlinks in this entry list will lead to a markdown notebook, if available
 * [W4 Reading - Count-based differential expression analysis of RNA sequencing data using R and Bioconductor](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/W4-Reading-%E2%80%90-Count%E2%80%90based-differential-expression-analysis-of-RNA-sequencing-data-using-R-and-Bioconductor)
 * [W4 Reading - edgeR 4.0](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/W4-Reading-%E2%80%90-edgeR-4.0)
 * [W5 Reading - Annotation decay](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/W5-Reading-%E2%80%90-Annotation-decay)
+* [W5 Reading - Toward a gold standard for benchmarking gene set enrichment analysis](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/W5-Reading-%E2%80%90-Toward-a-gold-standard-for-benchmarking-gene-set-enrichment-analysis)
