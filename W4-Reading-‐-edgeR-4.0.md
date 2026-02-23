@@ -7,6 +7,7 @@ Notes for the week 4 reading "edgeR 4.0: powerful differential analysis of seque
 This paper details the many features of the DGE analysis R package edgeR, focusing on new updates for their newest major version, edgeR 4.0. These notes detail things that stuck out to me while reading.
 
 <img width="521" height="856" alt="image" src="https://github.com/user-attachments/assets/fe73d29e-0d74-4ae9-af90-ca7f74e7763b" />
+
 Typical edgeR workflow. Figure adapted from Chen et al. (2025).
 
 * In edgeR, use of an explicit probabilistic count distribution allows edgeR to make meaningful inferences even for low counts.
