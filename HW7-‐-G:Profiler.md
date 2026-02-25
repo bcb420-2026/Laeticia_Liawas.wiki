@@ -4,7 +4,7 @@ Entry for the G:Profiler homework assignment. There are questions I need to answ
 
 # Entry
 
-I used this [gene list](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt), with the [web-based G:Profiler (https://biit.cs.ut.ee/gprofiler/gost). You can either copy paste your gene list, or upload a file i.e. text file.
+I used this [gene list](https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt), with the [web-based G:Profiler] (https://biit.cs.ut.ee/gprofiler/gost). You can either copy paste your gene list, or upload a file i.e. text file.
 
 <img width="1485" height="652" alt="image" src="https://github.com/user-attachments/assets/0376fd38-ad52-4bd3-8f19-dcbc96d738df" />
 
