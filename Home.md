@@ -30,7 +30,8 @@ The hyperlinks in this entry list will lead to a markdown notebook, if available
 
 ## Assignment entry list
 
-* [Assignment 1 - Data set selection, cleaning and scoring](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/Assignment-1-%E2%80%90-Data-set-selection,-clean-and-scoring) 
+* [Assignment 1 - Data set selection, cleaning and scoring](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/Assignment-1-%E2%80%90-Data-set-selection,-clean-and-scoring)
+* [Assignment 2 - Data set Pathway and Network Analysis](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/Assignment-2-%E2%80%90-Data-set-Pathway-and-Network-Analysis)
 
 ## Notes on readings
 
