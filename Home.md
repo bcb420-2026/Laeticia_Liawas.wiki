@@ -26,6 +26,7 @@ The hyperlinks in this entry list will lead to a markdown notebook, if available
 * [HW5 - Differential Expression](https://bcb420-2026.github.io/Laeticia_Liawas/in_class_exercises/differential_expression/docs/)
 * [HW6 - Annotation sources](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/HW6-%E2%80%90-Annotation-sources)
 * [HW7 - G:Profiler](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/HW7-%E2%80%90-G:Profiler)
+* [HW8 - GSEA](https://github.com/bcb420-2026/Laeticia_Liawas/wiki/HW8-%E2%80%90-GSEA)
 
 ## Assignment entry list
 
