@@ -15,4 +15,4 @@ To prevent redownloading the data, I should specify the location of the data if 
 I started the Introduction, and included a brief summary of what has been done previously.
 
 I have decided to filter the results to p-value < 0.05. I have also decided to use g:profiler. 
-For the sources, I decided to include GO:bp, go:mm, the biological pathway databases, and HPA.
+For the sources, I decided to include GO:bp, go:mf, the biological pathway databases.
