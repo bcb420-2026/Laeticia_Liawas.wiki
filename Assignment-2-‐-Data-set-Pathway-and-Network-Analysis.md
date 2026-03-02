@@ -20,4 +20,4 @@ For the sources, I decided to include GO:bp, WP and REAC databases. Then, from t
 
 Interactive gprofiler manhattan plots are cool but they reduce performance a lot. I might turn it on for the final output if it does not tank performance too bad, but for now I kept it as non-interactive.
 
-Using the same parameters for upregulated genes from the whole list did not yield any significant terms. Even removing the limits did not yield any significant results. I have decided to keep the filtering anyway, to preserve specificity of the gene sets.
+Using the same parameters for upregulated genes from the whole list did not yield any significant terms. Even removing the limits did not yield any significant results. I have decided to keep the filtering anyway, to preserve specificity of the gene sets and so that even though the results were not statistically significant, it still be interesting to look at the top results.
