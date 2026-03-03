@@ -25,3 +25,7 @@ Interactive gprofiler manhattan plots are cool but they reduce performance a lot
 Using the same parameters for upregulated genes from the whole list did not yield any significant terms. Even removing the limits did not yield any significant results. I have decided to keep the filtering anyway, to preserve specificity of the gene sets and so that even though the results were not statistically significant, it still be interesting to look at the top results.
 
 Interestingly, repeating the same ORA for downregulated genes yielded more significant results.
+
+# 3/3/2026
+
+I decided to start with the GSEA for now, and I have decided to download the GMT from [here](https://download.baderlab.org/EM_Genesets/March_02_2026/Human/). For reproducibility's sake, I decided to explicitly use March 02 2026, instead of relying on the current release link. I also changed the ORA step to directly use the GMT so that they are more comparable.
