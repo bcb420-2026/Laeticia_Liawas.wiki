@@ -14,6 +14,8 @@ To prevent redownloading the data, I should specify the location of the data if 
 
 I started the Introduction, and included a brief summary of what has been done previously.
 
+I also went back to the A1 file to create an RDS of the differential expression analysis result table.
+
 I have decided to filter the results to p-value < 0.05. I have also decided to use g:profiler. I found that if I set a p-value that is too low, I don't get many significant terms in the ORA. Since 0.01 - 159, and 0.05 - 558, I should just keep it as 0.05. Besides, I need to work with subsets of this list later for upregulated and downregulated ORA.
 
 For the sources, I decided to include GO:bp, WP and REAC databases. Then, from the results I filtered it for results between 10 and 200 genes inclusive. Small changes in these thresholds don't seem to affect the results too drastically. 
@@ -21,3 +23,5 @@ For the sources, I decided to include GO:bp, WP and REAC databases. Then, from t
 Interactive gprofiler manhattan plots are cool but they reduce performance a lot. I might turn it on for the final output if it does not tank performance too bad, but for now I kept it as non-interactive.
 
 Using the same parameters for upregulated genes from the whole list did not yield any significant terms. Even removing the limits did not yield any significant results. I have decided to keep the filtering anyway, to preserve specificity of the gene sets and so that even though the results were not statistically significant, it still be interesting to look at the top results.
+
+Interestingly, repeating the same ORA for downregulated genes yielded more significant results.
