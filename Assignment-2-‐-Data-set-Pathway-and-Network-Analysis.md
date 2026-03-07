@@ -29,3 +29,18 @@ Interestingly, repeating the same ORA for downregulated genes yielded more signi
 # 3/3/2026
 
 I decided to start with the GSEA for now, and I have decided to download the GMT from [here](https://download.baderlab.org/EM_Genesets/March_02_2026/Human/). For reproducibility's sake, I decided to explicitly use March 02 2026, instead of relying on the current release link. I also changed the ORA step to directly use the GMT so that they are more comparable.
+
+# 3/5/2026
+
+Differentiation-related terms were enriched in the downreegulated genes, while not very many terms were significantly enriched in the upregulated genes. This may imply that certain genes especially ones relating to positive regulation of differentiation (into macrophages) being downregulated is more correlated with disease severity? Or protein modifications...
+
+I'm pretty confident my design was right (DHF - DF), and labelling of samples was done right too, but all the sources I see imply more macrophages?? Bro
+
+But there is a review that mentions a TF relating to diff. also being downregulated. Also this paper https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0007892#s3 describes finding that immune response is lower in DHF...
+
+hILCs signal for adaptive immunity cells to differentiate. Which means that if it is downregulated, there might be a lower immune and defense response 'activity', which makes sense actually. Also IFN lower in DHF, which I think also makes sense here actually. 
+
+I'm deciding to continue onto the the GSEA portion. I changed my mind haha and I decided to use the fgsea r package for this part.
+
+
+
