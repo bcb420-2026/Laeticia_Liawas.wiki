@@ -42,5 +42,10 @@ hILCs signal for adaptive immunity cells to differentiate. Which means that if i
 
 I'm deciding to continue onto the the GSEA portion. I changed my mind haha and I decided to use the fgsea r package for this part.
 
+# 3/7/2026
 
+Loading the GMT file with gmtPathways from fgsea package, seems to take a while. Probably because of the big file size.
+You can use the collapsedPathways function from fgsea to collapse pathways that are similar. You need to filter for significance or else it'll take super long.
+
+I keep getting repeats even with collapsed pathways. I decided to try pass it to unique() before plotting to get rid of those repeats. Upon inspecting the fgsea results, they are in fact basically the exact same. 
 
