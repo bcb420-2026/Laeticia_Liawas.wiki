@@ -49,3 +49,11 @@ You can use the collapsedPathways function from fgsea to collapse pathways that 
 
 I keep getting repeats even with collapsed pathways. I decided to try pass it to unique() before plotting to get rid of those repeats. Upon inspecting the fgsea results, they are in fact basically the exact same. The results are difficult to interpret because there does not seem to be a clear theme to the enriched pathways.
 
+# 3/8/2026
+
+Today I hopefully can complete the visualisation using Cytoscape.
+
+So I might redo the analysis separately for the cytoscape visualisation. The original pathway names are horrible for plotting but I need to have exact matches for the enrichment map visualisation :(
+
+
+
