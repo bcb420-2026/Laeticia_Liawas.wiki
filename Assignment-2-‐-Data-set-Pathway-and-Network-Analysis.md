@@ -55,5 +55,18 @@ Today I hopefully can complete the visualisation using Cytoscape.
 
 So I might redo the analysis separately for the cytoscape visualisation. The original pathway names are horrible for plotting but I need to have exact matches for the enrichment map visualisation :(
 
+# 3/9/2026
+
+I think I can just export the results from R into a file matching the format detailed here: https://enrichmentmap.readthedocs.io/en/latest/FileFormats.html#generic-results-files
+
+It seems .rnk and the enrichment file needs to be tsv. Enrichment file needs to specifically have phenotype +1, -1, and without quotes. Also, specifically use \t. If you want to include NES, put it (the column) after FDR.
+
+Rank file needs to be sorted in descending order. When writing files, it might be best to specify `quote = FALSE` with write.table().
+
+I also downloaded AutoAnnotate to be able to annotate the visualisation. 
+
+Extra note, gprofiler2 needs internet access to work. 
+
+
 
 
