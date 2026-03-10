@@ -2,7 +2,7 @@
 
 Notes while working on A2. 
 
-Complete report: TBA
+Complete report: https://bcb420-2026.github.io/Laeticia_Liawas/bcb420-assignment2
 
 # 3/1/2026
 
