@@ -15,3 +15,7 @@ Plan:
 * Comparison = 1 (for ORA)
 * Key insight = 1 (Conclusion slide).
 
+# 3/14/2026
+
+Added animations to control flow of the presentation and to direct the attention of the audience to certain aspects. Need to plan out 7 minute script
+
