@@ -2,6 +2,8 @@
 
 Notes while preparing presentation for Assignment 3.
 
+Presentation slides (pdf): https://github.com/bcb420-2026/Laeticia_Liawas/blob/main/bcb420-assignment3/A3_LaeticiaLiawas.pdf
+
 # 3/12/2026
 
 Today I started working on my slides. I plan to finish up until a summary of my results.
